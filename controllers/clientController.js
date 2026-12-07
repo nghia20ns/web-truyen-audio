@@ -207,7 +207,7 @@ exports.getHomePage = async (req, res) => {
                     .select('-link -linkDrive -driveLink -shortCode')
                     .skip(skip)
                     .limit(limit)
-                    .sort({ createdAt: -1, _id: -1 })
+                    .sort({ updatedAt: -1, _id: -1 })
                     .lean()
             ]);
 
