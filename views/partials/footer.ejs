@@ -39,6 +39,10 @@
                     <div class="msg admin">
                         Xin chào bạn! 👋 Mình là trợ lý hỗ trợ của <strong>Web Truyện Audio</strong>.<br><br>
                         👉 Bấm vào nút <strong>☰ Câu hỏi thường gặp</strong> ở thanh bên dưới để xem nhanh hướng dẫn mua, thanh toán thẻ cào & cách nghe truyện kèm video nhé!
+                        <div class="chat-inline-links">
+                            <a href="https://zalo.me/0336672088" target="_blank" class="inline-link-btn zalo">💬 Nhắn qua Zalo Admin</a>
+                            <a href="https://discord.gg/edkSbVmP4D" target="_blank" class="inline-link-btn discord">🎮 Nhắn qua Discord</a>
+                        </div>
                     </div>
                     <div class="msg-time">Tự động • Vừa xong</div>
                 </div>
@@ -404,9 +408,18 @@
     .btn-quick-zalo:hover { filter: brightness(1.08); }
     
     @media (max-width: 480px) {
-        .chat-box { width: 100%; height: 100%; max-height: 100%; bottom: 0; right: 0; border-radius: 0; }
+        .chat-box { 
+            width: 88%; 
+            max-width: 360px;
+            height: 75vh; 
+            max-height: 75dvh; 
+            bottom: 16px; 
+            right: 16px; 
+            border-radius: 16px; 
+        }
         .chat-box.active { display: flex; }
         .floating-chat-btn { bottom: 20px; right: 20px; }
+        .faq-popup-list { max-height: 45vh; }
     }
 </style>
 
