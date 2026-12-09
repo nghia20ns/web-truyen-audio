@@ -576,8 +576,8 @@
              const box = document.getElementById('chat-box');
              if(box.classList.contains('active') && window.innerWidth <= 480) {
                  requestAnimationFrame(() => {
-                     box.style.height = window.visualViewport.height + 'px';
-                     box.style.bottom = '0px'; 
+                     box.style.height = (window.visualViewport.height * 0.75) + 'px';
+                     box.style.bottom = '16px'; 
                      scrollToBottom();
                  });
              }
